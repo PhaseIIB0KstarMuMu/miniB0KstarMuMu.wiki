@@ -1,6 +1,7 @@
 ### Ntuple location: 
 
-PhaseII are located at `/gwteray/users/fiorendi/phaseII/p5prime_ntuples/`   
+PhaseII are located at `/gwteray/users/fiorendi/phaseII/p5prime_ntuples/` or equivalently at `/eos/cms/store/user/fiorendi/p5prime/phaseII` 
+
 RunII ntuples are also located in the same folder.  
 
 **naming convention:**

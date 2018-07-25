@@ -10,7 +10,7 @@ RunII ntuples are also located in the same folder.
  
 
 ### GEN level selections in MC production  
-* **RunI**: no selections  
+* **RunI**: muon pT > 3.3 GeV, muon |eta| < 2.3   
 * **Run II & PhaseII**: muon pT > 2.5 GeV, pion and kaon pT > 0.4 GeV, muon and tracks |eta| < 2.5  
 
 ### RECO pre-selections:  
@@ -31,5 +31,4 @@ filter efficiency error: 0.004258
 **N events:** 1021074  
 
 N = Lσ →  L = N/(σ * filter_eff)/BR(B0 → K\*mumu) = 1021074/536700000/0.02833/7.07E-7 = 89699 pb-1 = 89.699 fb-1
-
 

@@ -32,3 +32,6 @@ filter efficiency error: 0.004258
 
 N = Lσ →  L = N/(σ * filter_eff)/BR(B0 → K\*mumu) = 1021074/536700000/0.02833/7.07E-7 = 89699 pb-1 = 89.699 fb-1
 
+
+### RESULTS for PhaseII extrapolations:   
+[gDoc with numbers](https://docs.google.com/spreadsheets/d/1MHtUuX_4Umnza2R3wd2Zxk7X10l5e6OhJVASL8OVp8U/edit?usp=sharing)
